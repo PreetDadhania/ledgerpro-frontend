@@ -21,7 +21,7 @@ const IS = {
   transition: 'border 0.18s, box-shadow 0.18s',
 };
 
-const ITEM_NAMES = ['LLDPE Granules', 'HDPE Granules', 'LD Granules', 'Others'];
+const ITEM_NAMES = ['LLDPE Granules', 'HDPE Granules', 'LD Granules', 'Scrap', 'Others'];
 const PAY_MODES  = ['Cash', 'Bank Transfer', 'Cheque', 'Online', 'Hawala', 'Other'];
 
 /* ═══════════════════════════════════════════════════
